@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+data/raw/*.csv
+data/processed/*.csv
+# --- add these lines to your existing .gitignore ---
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+data/app.db
+data/_eval.db
+data/test_screenshots/
+data/raw/
+data/processed/
+.streamlit/secrets.toml
+reports/screenshot_eval.csv

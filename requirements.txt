@@ -1,0 +1,8 @@
+streamlit==1.67.0
+pandas
+numpy
+pillow
+imagehash
+python-dateutil
+rapidocr-onnxruntime
+psycopg2-binary

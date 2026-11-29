@@ -1,0 +1,27 @@
+{
+  "feature_columns": [
+    "amount",
+    "hour",
+    "day_of_week",
+    "sender_account_age_days",
+    "receiver_is_new",
+    "txns_last_1h",
+    "txns_last_24h",
+    "avg_amount_ratio",
+    "device_changed",
+    "location_distance_km",
+    "balance_drained_pct",
+    "is_night",
+    "log_amount",
+    "high_velocity",
+    "high_drain",
+    "is_collect",
+    "risk_signals",
+    "type_PAY",
+    "type_COLLECT",
+    "type_QR",
+    "type_MOBILE"
+  ],
+  "threshold": 0.8724814064578941,
+  "model_name": "Logistic Regression"
+}

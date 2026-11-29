@@ -1,0 +1,13 @@
+# Put this file at  <project root>/.streamlit/config.toml
+# Colours come from the palette: cream backgrounds (#FFF8DE, #FFF2C6) and a blue accent.
+# The accent is a slightly deeper shade of the palette blue (#8CA9FF) so white button text stays readable.
+
+[theme]
+base = "light"
+primaryColor = "#4A6FE3"
+backgroundColor = "#FFF8DE"
+secondaryBackgroundColor = "#FFF2C6"
+textColor = "#18255A"
+
+[client]
+toolbarMode = "minimal"
